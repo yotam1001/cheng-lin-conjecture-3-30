@@ -1,0 +1,9 @@
+2 no certificate for thresholds c = none
+3 no certificate for thresholds c = none
+4 no certificate for thresholds c = ['-1/2', '0', '1/2']
+5 no certificate for thresholds c = ['-1/2', '0', '1/2']
+6 no certificate for thresholds c = ['-1/2', '0', '1/2']
+7 no certificate for thresholds c = ['-1', '-1/2', '0', '1/2', '1']
+8 no certificate for thresholds c = ['-1/2', '0', '1/2']
+9 no certificate for thresholds c = ['-1', '-1/2', '0', '1/2', '1']
+10 no certificate for thresholds c = ['-1/2', '0', '1/2']
