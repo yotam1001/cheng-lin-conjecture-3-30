@@ -105,8 +105,8 @@ work on Conjecture 3.14. A search cannot rule out unpublished work.
 
 ## Credits
 
-Yotam Moshe, Idan Gan Levi, Ohav Betito, Boaz Cohen and Shay Gez Akiva.
-**Proof found by @BoazCohenJ.**
+**Proof found by @BoazCohenJ**, in a joint effort with @yotam1001 @idangnlv @ohaventura @mrtea7300-netizen
+(Yotam Moshe, Idan Gan Levi, Ohav Betito, Boaz Cohen and Shay Gez Akiva), November 2026.
 
 **Contributors:** @yotam1001 @idangnlv @ohaventura @BoazCohenJ @mrtea7300-netizen
 
